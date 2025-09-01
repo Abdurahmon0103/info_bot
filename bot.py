@@ -18,6 +18,11 @@ from handlers.frontend import frontend_router
 from handlers.backend import back_router
 from keyboards.frontend_keyboard import frontend_keyboard
 from handlers.signup import signup_router
+from handlers.mobile import mobile_router
+from handlers.desktop import desktop_router
+from handlers.animation import animation_router
+from handlers.webd import webd_router
+from handlers.threed import threed_router
 
 
 
@@ -37,7 +42,12 @@ async def main():
 
     dp: Dispatcher = Dispatcher()
 
-    dp.include_routers( 
+    dp.include_routers(
+        animation_router,
+        threed_router,
+        webd_router,
+        desktop_router,
+        mobile_router,
         frontend_router,
         signup_router,
         back_router,

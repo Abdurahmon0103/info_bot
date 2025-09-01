@@ -76,6 +76,7 @@ ma’lumotlarni boshqaradigan va tizimni ishlashini ta’minlaydigan
 mutaxassis.
 Uning vazifasi ma’lumotlar oqimini to‘g‘ri boshqarish, xavfsizlikni
 ta’minlash va frontend bilan uzviy ishlashdir.
+<b>Pastdagi videoda dasturlash xaqqida to'liq tushuntirilgan 👇</b>
     """
     )
-
+    await message.answer_video("BAACAgIAAxkBAAIFT2i1JEm1_TsDSDRsK5Qla6k-9VqxAAL6cgAC_KCpSTbwWgABmAji4DYE")

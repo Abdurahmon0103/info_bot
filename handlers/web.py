@@ -45,5 +45,7 @@ Java (Spring Boot)
 Databaselar: MySQL, PostgreSQL, MongoDB.
 
 Oddiy misol: YouTube’da videoni bosganingizda, backend serverdan video faylni olib kelib, sizga chiqaradi.
+<b>Pastdagi videoda dasturlash xaqqida to'liq tushuntirilgan 👇</b>
         """, reply_markup=web)
+    await message.answer_video("BAACAgIAAxkBAAIFS2i1I37vmp44_UPtK4o_BvbRihXoAAL0cgAC_KCpSXWhLdmijqt_NgQ")
 

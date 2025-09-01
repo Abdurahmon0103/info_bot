@@ -73,6 +73,8 @@ Frontend dasturchi — foydalanuvchi ko‘radigan barcha interfeysni
 yaratadigan mutaxassis.
 Uning vazifasi nafaqat chiroyli dizayn qilish, balki uni tezkor, qulay
 va interaktiv qilishdir.
+<b>Pastdagi videoda dasturlash xaqqida to'liq tushuntirilgan 👇</b>
     """,
     reply_markup=frontend_keyboard)
+    await message.answer_video("BAACAgIAAxkBAAIFTWi1JAFvcMuv3xYQzSdqdRtKAmmaAAJOggACGoeYSUKL1i_i7JucNgQ")
 

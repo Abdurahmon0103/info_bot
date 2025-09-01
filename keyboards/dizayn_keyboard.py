@@ -3,10 +3,6 @@ from aiogram.types import KeyboardButton, ReplyKeyboardMarkup
 dizayn = ReplyKeyboardMarkup(
     keyboard = [
         [
-            KeyboardButton(text="🎨 Graffik Dizayn"),
-            KeyboardButton(text="💻 UI/UX Dizayn"),
-        ],
-        [
             KeyboardButton(text="🌐 Web Dizayn"),
             KeyboardButton(text="🪄 Animatsiyalar")
         ],

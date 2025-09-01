@@ -32,7 +32,6 @@ async def process_any_message(message: Message):
         Masalan: Word, Photoshop, Telegram Desktop.
 
         Texnologiyalar: C#, Java, Python (Tkinter, PyQt), C++.
-        <b>Pastdagi videoda dasturlash xaqqida to'liq tushuntirilgan</b>
-        https://youtu.be/RzjWJHwFL-E?si=uR2tskM8l1bl_Sjv
+        <b>Pastdagi videoda dasturlash xaqqida to'liq tushuntirilgan 👇</b>
     """, reply_markup=dasturlash)
-
+    await message.answer_video("BAACAgIAAxkBAAIFPGi1IVpfQo3b2gABw5Ne2KrIxzQrhwAC3HIAAvygqUmIYfcS7sdubTYE")

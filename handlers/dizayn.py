@@ -17,4 +17,5 @@ async def process_any_message(message: Message):
     4.Motion dizayn 🪄 – Animatsiya va video dizayn (intro/outro, reklama roliklar).
     5.3D dizayn 🧊 – 3D modellash, o‘yinlar, arxitektura, animatsiya.
     """, reply_markup=dizayn)
+    await message.answer_video("BAACAgIAAxkBAAIFn2i1KpC4UZ_MNWior6kvWsQuXHSMAAJGcwAC_KCpSYH-yNQsSEcrNgQ")
 
