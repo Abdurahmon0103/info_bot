@@ -1,0 +1,73 @@
+=======================================Telegram bo't game================================
+from aiogram import Router, Bot, Dispatcher, F
+from aiogram.types import Message
+from aiogram.filters.command import Command
+from aiogram.types import CallbackQuery
+
+import asyncio
+from aiogram.types import ReplyKeyboardMarkup, KeyboardButton, InlineKeyboardButton, InlineKeyboardMarkup
+import random
+t_son = random.randint(1,10)
+
+
+start = Router()
+
+tugma = [
+    [KeyboardButton(text="O'yinni boshlash")],
+    [KeyboardButton(text="Qaytadan boshlash")],
+
+]
+tugmalar = ReplyKeyboardMarkup(keyboard=tugma, resize_keyboard=True)
+
+game = [
+    [InlineKeyboardButton(text="O'yinni boshlash", callback_data="startGame")]
+]
+
+gameStart = InlineKeyboardMarkup(inline_keyboard=game)
+
+@start.message(Command("start"))
+async def salom(message: Message):
+    await message.answer("Salom. O'yinga hush kelibsiz", reply_markup=tugmalar)
+
+@start.message(F.text == "O'yinni boshlash")
+async def salomdef(message: Message):
+    await message.reply("O'ylagan sonimni topishga harakat qiling: ")
+
+@start.message()
+async def check(message: Message):
+    
+    if int(message.text) == t_son:
+        await message.reply("Tabriklayman! Siz o'ylagan sonni topdingiz!")
+    elif (int(message.text) > 10):
+        await message.reply("Iltimos 1 dan 10 gacha son kiriting!")
+    elif (int(message.text) < 0):
+        await message.reply("Iltimos 1 dan 10 gacha son kiriting!")
+    elif (int(message.text) < t_son):
+        await message.reply("Siz o'ylagan son random sondan kichkina!")
+    elif (int(message.text) > t_son):
+        await message.reply("Siz o'ylagan son random sondan katta!")
+    
+
+@start.message(Command("help"))
+async def help(message: Message):
+    await message.answer("Salom. kompyuter bir son o'ylaydi. Siz uni topishingiz kerak. kompyuter sizga topishda yordam ham beradi. ", reply_markup=gameStart)
+
+@start.callback_query(lambda c: c.data == "startGame")
+async def startGame(query: CallbackQuery):
+    await query.answer("Inline keyboard bosildi")
+
+async def main():
+        
+    bot = Bot(token="8019164511:AAEfqUaXx2rsJapGYEzUaxPElbAPXQmTmH0")
+    dp = Dispatcher()
+
+    dp.include_routers(start)
+
+
+    await dp.start_polling(bot)
+
+
+
+if __name__ == "__main__":
+    asyncio.run(main())
+=======================================================================================
